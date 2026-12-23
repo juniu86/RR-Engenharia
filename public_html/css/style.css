@@ -1073,7 +1073,7 @@ p { font-weight: 400; color: var(--gray-700); }
 
 .footer-brand { max-width: 320px; }
 .footer-logo { height: 55px; width: auto; object-fit: contain; margin-bottom: 20px; }
-.footer-desc { font-size: 0.9rem; color: rgba(255,255,255,0.45); line-height: 1.8; }
+.footer-desc { font-size: 0.9rem; color: rgba(255,255,255,0.6); line-height: 1.8; }
 
 .footer h4 {
   color: var(--white);
@@ -1083,11 +1083,12 @@ p { font-weight: 400; color: var(--gray-700); }
   margin-bottom: 24px;
 }
 
-.footer-links a {
+.footer-links a,
+.footer-links span {
   display: block;
   padding: 7px 0;
   font-size: 0.9rem;
-  color: rgba(255,255,255,0.45);
+  color: rgba(255,255,255,0.6);
   transition: var(--transition);
 }
 .footer-links a:hover { color: var(--white); padding-left: 4px; }
@@ -1098,7 +1099,7 @@ p { font-weight: 400; color: var(--gray-700); }
   align-items: center;
   justify-content: space-between;
   font-size: 0.8rem;
-  color: rgba(255,255,255,0.3);
+  color: rgba(255,255,255,0.6);
 }
 
 /* --- FAQ --- */
@@ -1308,7 +1309,7 @@ p { font-weight: 400; color: var(--gray-700); }
 .stat-card .stat-unit {
   display: block;
   font-size: 0.7rem;
-  color: rgba(255,255,255,0.35);
+  color: rgba(255,255,255,0.6);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 1.2px;
@@ -1451,7 +1452,7 @@ p { font-weight: 400; color: var(--gray-700); }
 
 .spec-item .spec-label {
   font-size: 0.7rem;
-  color: rgba(255,255,255,0.4);
+  color: rgba(255,255,255,0.6);
   text-transform: uppercase;
   letter-spacing: 1.5px;
   font-weight: 600;
