@@ -1950,3 +1950,36 @@ body.wa-builder-open { overflow: hidden; }
  .nav-list{position:fixed;top:88px;left:0;right:0;bottom:0;min-height:calc(100dvh - 88px);overflow-y:auto;background:var(--navy);flex-direction:column;align-items:stretch;padding:24px;gap:4px;transform:translateX(100%);visibility:hidden;transition:transform .3s ease,visibility .3s ease;z-index:999}
  .nav-list.open{transform:translateX(0);visibility:visible}.nav-link{font-size:1rem;padding:14px 20px;width:100%}.nav-link::after{display:none}.nav-cta{margin:16px 0 0;text-align:center;display:block}.menu-toggle{display:flex}
 }
+
+/* --- Home: foco em manutenção predial e carregadores (28/12/2026) --- */
+.hero-focus { display: grid; gap: 20px; position: relative; z-index: 3; }
+.focus-card {
+  display: block;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: var(--radius-lg);
+  padding: 28px 30px;
+  color: var(--white);
+  text-decoration: none;
+  text-align: left;
+  transition: var(--transition);
+}
+.focus-card:hover, .focus-card:focus-visible { background: rgba(255,255,255,0.1); border-color: var(--blue); transform: translateY(-3px); }
+.focus-card .focus-kicker { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8fb8ff; margin-bottom: 8px; }
+.focus-card h3 { color: var(--white); font-size: 1.35rem; margin-bottom: 10px; }
+.focus-card ul { list-style: none; padding: 0; margin: 0 0 14px; }
+.focus-card li { color: rgba(255,255,255,0.8); font-size: 0.95rem; padding: 4px 0 4px 22px; position: relative; }
+.focus-card li::before { content: '✓'; position: absolute; left: 0; color: #8fb8ff; font-weight: 700; }
+.focus-card .focus-cta { font-weight: 700; color: #8fb8ff; }
+.focus-section .focus-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: start; }
+.focus-section .focus-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.focus-section .focus-list li { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-md, 12px); padding: 16px 18px; }
+.focus-section .focus-list strong { color: var(--navy); }
+.focus-section .focus-list a { color: var(--blue); font-weight: 700; }
+.focus-section p { font-size: 1.05rem; }
+.also-serve { text-align: center; margin-top: 40px; color: var(--gray-700); }
+.also-serve a { color: var(--blue); font-weight: 700; }
+@media (max-width: 1024px) {
+  .hero-focus { margin-top: 40px; }
+  .focus-section .focus-grid { grid-template-columns: 1fr; gap: 32px; }
+}
