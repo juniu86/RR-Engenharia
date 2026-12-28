@@ -1983,3 +1983,23 @@ body.wa-builder-open { overflow: hidden; }
   .hero-focus { margin-top: 40px; }
   .focus-section .focus-grid { grid-template-columns: 1fr; gap: 32px; }
 }
+
+/* --- Trabalhos realizados (28/12/2026) --- */
+.job-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.job-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-lg); padding: 24px; }
+.job-card h3 { font-size: 1.1rem; margin: 8px 0 10px; color: var(--navy); }
+.job-card p { font-size: 0.97rem; color: var(--gray-700); margin: 0; }
+.job-card .job-place { font-size: 0.82rem; font-weight: 700; color: #0752c9; }
+.job-card .job-status { margin-top: 12px; font-weight: 700; color: var(--navy); }
+.ba-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 40px; }
+.ba-pair { margin: 0; }
+.ba-pair .ba-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; border-radius: var(--radius-lg); overflow: hidden; }
+.ba-pair .ba-img { position: relative; }
+.ba-pair img { width: 100%; height: 280px; object-fit: cover; display: block; }
+.ba-pair .ba-tag { position: absolute; left: 10px; top: 10px; background: var(--navy); color: var(--white); font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; }
+.ba-pair figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--gray-700); }
+.section .reveal > p + p, .section .reveal > ul + p, .section .reveal > ol + p { margin-top: 16px; }
+.section .reveal > p + ul[style*="padding-left"], .section .reveal > p + ol[style*="padding-left"] { margin-top: 12px; }
+.section .reveal > ul[style*="padding-left"] { list-style: disc; }
+.section .reveal > ol[style*="padding-left"] { list-style: decimal; }
+.focus-section p + p { margin-top: 16px; }
